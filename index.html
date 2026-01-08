@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Resmi Informasi UKT | Universitas Muhammadiyah Sumatera Utara</title>
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            margin: 0;
+            background: #f4f6f8;
+            color: #000;
+        }
+        header {
+            background: #0b3c6d;
+            color: #fff;
+            padding: 20px;
+        }
+        .kop {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .kop img {
+            height: 90px;
+        }
+        .kop-text h1 {
+            margin: 0;
+            font-size: 24px;
+            text-transform: uppercase;
+        }
+        .kop-text p {
+            margin: 4px 0 0;
+            font-size: 14px;
+        }
+        nav {
+            background: #e9ecef;
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            color: #0b3c6d;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            max-width: 960px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 6px;
+        }
+        h2 {
+            border-bottom: 2px solid #0b3c6d;
+            padding-bottom: 5px;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #b30000;
+        }
+        footer {
+            background: #e9ecef;
+            text-align: center;
+            padding: 15px;
+            font-size: 13px;
+            color: #333;
+        }
+        section { display: none; }
+        section.active { display: block; }
+    </style>
+    <script>
+        function showPage(id) {
+            document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+            document.getElementById(id).classList.add('active');
+        }
+        window.onload = function() { showPage('home'); }
+    </script>
+</head>
+<body>
+
+<header>
+    <div class="kop">
+        <img src="logo-umsu.png" alt="Logo UMSU" />
+        <div class="kop-text">
+            <h1>Universitas Muhammadiyah Sumatera Utara</h1>
+            <p>Jl. Kapten Mukhtar Basri No.3, Medan | www.umsu.ac.id</p>
+        </div>
+    </div>
+</header>
+
+<nav>
+    <a href="#" onclick="showPage('home')">Home</a>
+    <a href="#" onclick="showPage('pengumuman')">Pengumuman</a>
+    <a href="#" onclick="showPage('kontak')">Kontak</a>
+</nav>
+
+<div class="container">
+    <section id="home">
+        <h2>Selamat Datang</h2>
+        <p>
+            Website ini merupakan media resmi Universitas Muhammadiyah Sumatera Utara dalam menyampaikan
+            informasi akademik, khususnya terkait kewajiban pembayaran Uang Kuliah Tunggal (UKT) mahasiswa.
+        </p>
+    </section>
+
+    <section id="pengumuman">
+        <h2>Pengumuman Pembayaran UKT</h2>
+        <p>
+            Diberitahukan kepada seluruh mahasiswa aktif Universitas Muhammadiyah Sumatera Utara bahwa
+            pembayaran Uang Kuliah Tunggal (UKT) semester berjalan wajib dilaksanakan sesuai ketentuan.
+        </p>
+        <p><strong>Besaran UKT:</strong> <span class="highlight">Rp14.500.000,-</span></p>
+        <ul>
+            <li>Pembayaran dilakukan melalui bank mitra resmi universitas.</li>
+            <li>Mahasiswa yang belum melunasi UKT tidak dapat melakukan pengisian KRS.</li>
+            <li>Simpan bukti pembayaran sebagai arsip akademik.</li>
+        </ul>
+    </section>
+
+    <section id="kontak">
+        <h2>Kontak Resmi</h2>
+        <p>
+            Biro Keuangan Universitas Muhammadiyah Sumatera Utara<br />
+            Email: keuangan@umsu.ac.id<br />
+            Telepon: (061) xxxxxxx
+        </p>
+    </section>
+</div>
+
+<footer>
+    © 2026 Universitas Muhammadiyah Sumatera Utara | Website Resmi Informasi UKT
+</footer>
+
+</body>
+</html>
